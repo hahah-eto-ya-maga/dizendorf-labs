@@ -3,3 +3,4 @@ lab*/*.png
 !lab*/requirements.txt
 lab*/output/
 **/__pycache__/
+tmp/
